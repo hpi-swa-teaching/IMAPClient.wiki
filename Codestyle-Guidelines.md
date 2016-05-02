@@ -3,7 +3,7 @@
 * code & comments always in English
 * as few points as possible
 * if one statement: everything in one line; 
-elese: opening bracket in first line -> return -> closing bracket at the end of the last line
+else: opening bracket in first line -> new line-> closing bracket at the end of the last statement
 * whitespace before and after every binary operator; e.g.: (a + b) * c, z @ c
 * cascade: after receiver new line
 * getter/setter no additional logic!
