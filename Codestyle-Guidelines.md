@@ -11,18 +11,18 @@ elese: opening bracket in first line -> return -> closing bracket at the end of 
 
 ## naming
 
-### camelCase (aVeryGoodMethod)
+#### camelCase (aVeryGoodMethod)
 
 * variables (local/instance)
 * methods
 * parameter
 
-### first letter uppercase (e.g.: Email)
+#### first letter uppercase (e.g.: Email)
 
 * class names
 * class categories
 
-### everything lowercase and whitespaces (e.g.: not yet classified)
+#### everything lowercase and whitespaces (e.g.: not yet classified)
 
 * method categories
 
