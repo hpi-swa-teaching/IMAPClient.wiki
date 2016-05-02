@@ -8,6 +8,7 @@ elese: opening bracket in first line -> return -> closing bracket at the end of 
 * cascade: after receiver new line
 * getter/setter no additional logic!
 * only use getter and setter to access instance variables
+* local variables: | temp1 temp2 tempJohannes |
 
 ## naming
 
