@@ -6,4 +6,5 @@ IMAP-Client
 Workflow
 -----
 
+- [[Codestyle Guidelines]]
 - [[Working with git]]
