@@ -22,6 +22,7 @@ else: opening bracket in first line -> new line-> closing bracket at the end of 
 
 * class names
 * class categories
+* class variable names
 
 #### everything lowercase and whitespaces (e.g.: not yet classified)
 
