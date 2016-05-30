@@ -9,6 +9,7 @@ else: opening bracket in first line -> new line-> closing bracket at the end of 
 * getter/setter no additional logic!
 * only use getter and setter to access instance variables
 * local variables: | temp1 temp2 tempJohannes |
+* use of cascades
 
 ## naming
 
