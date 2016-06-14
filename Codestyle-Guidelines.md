@@ -4,17 +4,18 @@
 * as few points as possible...
 * if one statement: everything in one line; 
 else: opening bracket in first line -> new line-> closing bracket at the end of the last statement
-* whitespace before and after every binary operator; e.g.: (a + b) * c, z @ c
+* whitespace before and after every binary operator; e.g.: `(a + b) * c, z @ c`
 * cascade: after receiver new line
 * getter/setter no additional logic!
 * only use getter and setter to access instance variables
-* local variables: | endpoint port address |
+* local variables: `| endpoint port address |`
 * use of cascades
 
 #### brackets
-* whitespace before and after curly brackets { windowSpec . buttonSpec }
-* whitespace before and after square brackets [ :sig | self inform: sig ]
-* NO whitespace before and after round brackets (self isTrue)
+* whitespace before and after curly brackets `{ windowSpec . buttonSpec }`
+* whitespace before and after square brackets, NO whitespace between 2 brackets
+`[[ :sig | self inform: sig ] on: Error do: self destruct ]`
+* NO whitespace before and after round brackets `(self isTrue)`
 
 ## naming
 
