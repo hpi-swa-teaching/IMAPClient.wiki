@@ -2,6 +2,7 @@ IMAP-Client
 ===========
 
 - **[[Home]]**
+- [[Example Usages]]
 
 Workflow
 -----
