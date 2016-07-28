@@ -1,1 +1,1 @@
-Welcome to the SWT16-Project-02 wiki!
+Welcome to the SWT16-Project-02 wiki! If you are the next SWT group developing this project, start here: [[System Overview]].
