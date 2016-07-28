@@ -14,6 +14,7 @@ Workflow
 
 - [[Codestyle Guidelines]]
 - [[Working with git]]
+- [[Smalltalk Style Guide]]
 
 Misc
 -----
