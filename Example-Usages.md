@@ -13,4 +13,4 @@ Open a workspace and use the following commands to use the framework:
     inbox := endpoint rootFolder childFolders first.
     inbox fetchHeaders.
     inbox emails do: [ :each | each retrieveBody.
-        each printToTranscript ]
+        Transcript show: each ]
