@@ -5,6 +5,7 @@ Open the UI using the following command: `ICLoginDialog open.` Fill in your cred
 Open a workspace and use the following commands to use the framework:
 
     endpoint := ICEndPoint new.
+    endpoint ssl: false.
     endpoint connectTo: 'host adress' on: 143.
     endpoint login: 'username' using: 'password'.
     endpoint listAllFolders.
