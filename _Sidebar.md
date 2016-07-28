@@ -7,7 +7,7 @@ System Overview
 -----
 - [[System Overview]]
 - [[Example Usages]]
-- [[Proposed User Stories for 2017]]
+- [[User-Story-Inspiration-for-2017]]
 
 Workflow
 -----
