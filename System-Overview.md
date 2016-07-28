@@ -1,3 +1,3 @@
 Download an overview of our architecture, our presentation and a screencast displaying how to use the IMAP client [here](https://drive.google.com/open?id=0B7f8RbYgQi1GczYyUVY0blRHY1E).
 
-![architecture](http://www.julianweise.de/Studium/Systemarchitektur)
+![architecture](http://www.julianweise.de/Studium/Systemarchitektur.png)
