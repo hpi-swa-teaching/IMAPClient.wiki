@@ -5,7 +5,7 @@ IMAP-Client
 
 System Overview
 -----
-- [[Architecture-Overview-Presentation-2016-Screencast]]
+- [[System Overview]]
 - [[Example Usages]]
 - [[Proposed User Stories for 2017]]
 
