@@ -24,3 +24,4 @@ Testing
 Misc
 -----
 - [[IMAP commands and responses]]
+- [[Reset IMAP client]]
