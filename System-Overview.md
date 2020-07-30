@@ -1,4 +1,8 @@
+## 2020 
+
+
 ## 2019
+Die Architektur ist abgebildet auf unseren [Vortragsfolien](https://drive.google.com/open?id=1Ur7OPWMVdrOQrgvf8LzmULd6_uVrmG0k)
 
 ## 2018
 The extended architecture can be seen [here](https://drive.google.com/file/d/0B7DmQDOI4mJbdm0tTF9hMnVHV0U/view?usp=sharing).
