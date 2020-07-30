@@ -1,4 +1,14 @@
-Welcome to the SWT-IMAP wiki! If you are the next SWT group developing this project, have a look at: [[System Overview]].
+## 2020
+
+Dear new IMAP Team,
+welcome to this super awesome project!
+
+Be aware that this project has been passed on for generations of SWT teams and will hopefully continue to do so. Therefore it has a lot of legacy code that you will probably have to dive into very deeply. We suggest you ask your tutor what _reverse engineering_ means and how you can use it to start with this project. Trust us, it will help! (We haven't and we regret that!)
+
+During the last iteration we have refactored quite a lot. So has the team before us, and the team before them, and ... you see where this is going.
+We hope that we have left you relatively understandable code. If that is not enough, have a look at this wiki where we documented some of our findings. Also there might be some good hints in closed issues and their comments. If you have investigated all of these sources and still have questions, feel free to reach out to us.
+
+We are glad you are here and will continue this tradition of IMAP-Refactorings for another year. We wish you the best of luck and don't forget to have fun on the way!
 
 ## 2019
 
