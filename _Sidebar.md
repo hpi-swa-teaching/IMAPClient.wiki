@@ -6,7 +6,7 @@ IMAP-Client
 System Overview
 -----
 - [[System Overview]]
-- [[Example Usages]]
+- [[Architecture]]
 - [[User Story Inspiration for 2017]]
 
 Workflow
