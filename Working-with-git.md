@@ -1,3 +1,7 @@
+**This page is no longer relevant as we are now able to use the Git Browser in Sqeak, which you should have gotten an introduction to already.**
+We are still leaving this page here for documentation reasons.
+
+
 # Working with git
 
 Squeak does not support git natively, but we can use filetree to save the Smalltalk source code on our filesystem. From there we can use git in the manner of regular files.
