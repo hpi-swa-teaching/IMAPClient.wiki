@@ -17,7 +17,7 @@ Workflow
 - [[Issue Labels Legend]]
 
 
-Misc
+IMAP
 -----
 - [[IMAP commands and responses]]
 - [[Reset IMAP Accounts]]
