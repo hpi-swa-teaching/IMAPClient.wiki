@@ -16,9 +16,6 @@ Workflow
 - [[Git Workflow]]
 - [[Issue Labels Legend]]
 
-Testing
-----
-- [[Unit Test Overview]]
 
 Misc
 -----
