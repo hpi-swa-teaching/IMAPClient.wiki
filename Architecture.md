@@ -1,5 +1,5 @@
 ## 2020 
-
+You can see the architecture of our project. It is a snapshot of our presentation, which means that there might have been minor changes after the presentation date that are not reflected in [this](https://drive.google.com/file/d/1m314sipzoQycF__4Oel_ROpxzKfBnOoc/view?usp=sharing) diagram.
 
 ## 2019
 Die Architektur ist abgebildet auf unseren [Vortragsfolien](https://drive.google.com/open?id=1Ur7OPWMVdrOQrgvf8LzmULd6_uVrmG0k)
