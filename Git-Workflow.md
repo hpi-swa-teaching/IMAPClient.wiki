@@ -1,6 +1,6 @@
 ## Branches
 
-* master: This is our production code. It should contain a working version at all times. We enforce a green build policy here.
+* master: This is our production code. It should contain a working version at all times.
 
 * develop: This branch contains the current status for the development team. Here you can check whether the features you developed on different branches work together nicely. It may fail at certain times, but should be fixed as soon as possible (especially never merge another feature onto a failing dev branch).
 
@@ -17,13 +17,6 @@ Please start a new branch for each change and name it accordingly to it's catego
 - `fix/title`
 
 Branches that are still Work in Progress need to be indicated as such (WIP).
-
-### Green Build Policy
-
-The master branch should **always** pass all the test.
-If there are failing test, the lastest commits will be reverted up to the last working version.
-
-The develop branch also works as a safety net for this policy. In case tests fail during a merge of a change branch into develop, you can fix it there without having to revert on the master branch.
 
 ## Reviews
 
