@@ -20,11 +20,9 @@
 
 ## whitespaces
 * whitespace before and after every binary operator; e.g.: `(a + b) * c, z @ c`
-* whitespace before and after curly brackets `{ windowSpec . buttonSpec }`
-* whitespace before and after square brackets
 * NO whitespace between two brackets
-for example: `[[ :sig | self inform: sig ] on: Error do: self destruct ]`
-* NO whitespace before and after round brackets `(self isTrue)`
+for example: `[[:sig | self inform: sig] on: Error do: self destruct]`
+* NO whitespace before and after all brackets `(self isTrue)`
 
 ## indentation
 * camelCase for variables, methods and parameters
