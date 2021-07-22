@@ -1,3 +1,7 @@
+## 2021
+![This year's architecture](https://lukasrost.de/_media/wiki/current_architecture.png)
+![The architecture before our iteration](https://lukasrost.de/_media/wiki/old_architecture.png)
+
 ## 2020 
 Here you can see the architecture of our project. It is a snapshot of our presentation, which means that there might have been minor changes after the presentation date that are not reflected in [this](https://drive.google.com/file/d/1m314sipzoQycF__4Oel_ROpxzKfBnOoc/view?usp=sharing) diagram.
 
