@@ -1,3 +1,14 @@
+## 2021
+Hi, new IMAP team!
+
+Most things the two teams before us said are still valid even after this year's round of IMAP refactorings. Here are some additional ideas on how to start:
+
+* First, you should familiarize yourselves with the architecture of this great project. We have left you some hopefully useful class diagrams on the "Architecture" wiki page.
+* Take a look at the "good first issues". They will help you understanding how the IMAP-Client works as well as showing you some parts of the code that should probably be refactored quickly.
+* Closed issues and pull request might hold a lot of valuable information ;)
+* Feel free to reach out to us if something is unclear :)
+* [Our presentation slides](https://github.com/hpi-swa-teaching/IMAPClient/files/6862462/SWT-IMAP-Client-2021.pdf)
+
 ## 2020
 
 Dear new IMAP Team,
@@ -12,7 +23,7 @@ We are glad you are here and will continue this tradition of IMAP-Refactorings f
 
 ## 2019
 
-Schön, dass ihr da seid. Das Team aus 2019 möchte euch folendes mitteilen:
+Schön, dass ihr da seid. Das Team aus 2019 möchte euch folgendes mitteilen:
 
 * So wie wir werdet ihr einen Haufen Legacy Code vorfinden. Bevor ihr anfangt, Features zu implementieren, macht euch wirklich mit der Codebase vertraut und lernt ihre Probleme kennen. Wir haben in der zweiten Projekthälfte angefangen, eine ganze Menge umzubauen und zu refactoren. 
 * Organisiert ein Treffen mit uns. Vermutlich kann es euch wirklich helfen, von uns zu erfahren, wie man am besten weitermachen kann.
