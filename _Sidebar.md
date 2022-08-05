@@ -7,6 +7,7 @@ System Overview
 -----
 - [[Architecture]]
 - [[User Story Inspiration]]
+- [[Synchronisation process]]
 
 Workflow
 -----
