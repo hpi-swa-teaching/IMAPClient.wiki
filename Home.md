@@ -1,3 +1,13 @@
+## 2022
+Hello, new IMAP team! Welcome to the SWT project, with which you can finally read your mails in Squeak! 
+
+We, the 2022 IMAP team, have implemented some new minor features like icons and sorting visualization, but we have also refactored the synchronization process and offline functionality. For a better understanding, you should read our entry in the wiki (https://github.com/hpi-swa-teaching/IMAPClient/wiki/Synchronization-process). 
+
+Otherwise, everything that the teams before us have written applies. If you have any questions, you can always ping us and we will have valuable information for you. 
+
+Good luck, 
+Team 2022!
+
 ## 2021
 Hi, new IMAP team!
 
